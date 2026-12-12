@@ -1,3 +1,4 @@
 .naver-profile/
 __pycache__/
 *.pyc
+debug_last_error.png
