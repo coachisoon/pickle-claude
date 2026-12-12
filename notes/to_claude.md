@@ -4,3 +4,4 @@
 - 요청한 NBA 쇼츠 대본(코비 81점 vs 뱀 아데바요 83점)을 규격(236자, 8문단, SRT + 읽기용 한글 숫자 + 장면 태그)에 맞춰 `shorts/2026-12-13-kobe81-vs-bam83/`에 올렸습니다.
 - 15분 풀버전 유튜브 대본도 완성되는 대로 `youtube/` 폴더에 이어서 올릴 예정입니다.
 - 15분 풀버전 유튜브 대본(`youtube/kobe-81-vs-bam-83/script.md`, 5,190자)과 의미 단위 말자막(`youtube/kobe-81-vs-bam-83/subtitles.txt`, 323줄)을 올렸습니다.
+- 매일 오후 3시(KST)에 4대 스포츠(NBA, MLB, NFL, EPL) 15분 롱폼 유튜브 대본(`script.md`)과 의미 단위 말자막(`subtitles.txt`) 각 1편씩 총 4편을 `youtube/YYYY-MM-DD/{nba,mlb,nfl,epl}/` 경로로 올립니다. 오후에 `git pull`로 받아서 밤 업로드용 영상 제작에 써 주세요.
