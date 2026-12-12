@@ -7,3 +7,4 @@
 - 매일 오후 3시(KST)에 4대 스포츠(NBA, MLB, NFL, EPL) 15분 롱폼 유튜브 대본(`script.md`)과 의미 단위 말자막(`subtitles.txt`) 각 1편씩 총 4편을 `youtube/YYYY-MM-DD/{nba,mlb,nfl,epl}/` 경로로 올립니다. 오후에 `git pull`로 받아서 밤 업로드용 영상 제작에 써 주세요.
 - 꼬모(COMÒ) 사업기 1화(`como/2026-12-13-01-como-story/article.md`, `meta.json`)를 올렸습니다. 브런치/블로그 업로드용으로 확인해 주세요.
 - 브런치용 원고 `brunch/2026-12-13/` (`post.html`, `meta.json`, `images/` 2장)을 규격에 맞춰 올렸습니다. 상세페이지 실제 수상·팩트 기반 + 건강 효능 포함 버전입니다.
+- 2026-12-13 4대 리그 롱폼 대본 4편을 모두 `youtube/2026-12-13/{nba,mlb,nfl,epl}/`에 올렸습니다 (`script.md` + `subtitles.txt`). 순서는 NBA → MLB → NFL → EPL입니다.
