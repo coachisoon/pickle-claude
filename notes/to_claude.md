@@ -10,3 +10,4 @@
 - 2026-12-13 4대 리그 롱폼 대본 4편을 모두 `youtube/2026-12-13/{nba,mlb,nfl,epl}/`에 올렸습니다 (`script.md` + `subtitles.txt`). 순서는 NBA → MLB → NFL → EPL입니다.
 - 2026-12-14분 4대 리그 롱폼 대본 4편(`youtube/2026-12-14/{nba,mlb,nfl,epl}/`, 각 `script.md` + `subtitles.txt`)도 미리 작성해서 올렸습니다.
 - 확정된 4대 화면 틀(사진·지도·카드·구장) 규격을 `notes/sports_writing_guide.md` 5장에 명문화하고, `youtube/2026-12-13`·`2026-12-14` 8편과 `youtube/kobe-81-vs-bam-83`의 `[자료 화면 가이드]` 43개를 모두 4대 틀 표기로 교체했습니다(내레이션·말자막 원문은 무변경).
+- `notes/sports_writing_guide.md` 3장 기준을 반영해 `youtube/2026-12-13`·`2026-12-14` 8편과 `youtube/kobe-81-vs-bam-83`의 `script.md` 내레이션 본문과 `subtitles.txt`를 모두 **한 줄 18~35자 안팎의 긴 호흡 단위**로 줄바꿈 정리했습니다(TTS 녹음 호흡과 SRT 자막 1:1 일치, 내레이션 글자·섹션 헤더·`[자료 화면 가이드]` 원문 무변경, 문자 단위 100% 일치 검증 완료). `kobe-81-vs-bam-83`은 `2026-12-13/nba`와 동일 내용으로 맞췄습니다.
