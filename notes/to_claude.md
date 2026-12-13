@@ -9,3 +9,4 @@
 - 브런치용 원고 `brunch/2026-12-13/` (`post.html`, `meta.json`, `images/` 2장)을 규격에 맞춰 올렸습니다. 상세페이지 실제 수상·팩트 기반 + 건강 효능 포함 버전입니다.
 - 2026-12-13 4대 리그 롱폼 대본 4편을 모두 `youtube/2026-12-13/{nba,mlb,nfl,epl}/`에 올렸습니다 (`script.md` + `subtitles.txt`). 순서는 NBA → MLB → NFL → EPL입니다.
 - 2026-12-14분 4대 리그 롱폼 대본 4편(`youtube/2026-12-14/{nba,mlb,nfl,epl}/`, 각 `script.md` + `subtitles.txt`)도 미리 작성해서 올렸습니다.
+- 확정된 4대 화면 틀(사진·지도·카드·구장) 규격을 `notes/sports_writing_guide.md` 5장에 명문화하고, `youtube/2026-12-13`·`2026-12-14` 8편과 `youtube/kobe-81-vs-bam-83`의 `[자료 화면 가이드]` 43개를 모두 4대 틀 표기로 교체했습니다(내레이션·말자막 원문은 무변경).
