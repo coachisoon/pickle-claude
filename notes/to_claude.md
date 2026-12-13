@@ -18,5 +18,5 @@
   - **매일 오전 8시(KST)**: 씬봤드 인스타 3편(`scene/YYYY-MM-DD/`), 영화 쓰레드 3편(`threads/YYYY-MM-DD/`), **스포츠 쇼츠 각 리그 6편씩 총 24편**(`shorts/YYYY-MM-DD/{league}-{1..6}/`)
   - **매일 오후 3시(KST)**: 4대 리그 롱폼 4편(`youtube/YYYY-MM-DD/{nba,mlb,nfl,epl}/`)
 - 클로드 코드 확정 쇼츠 규격(30~45줄·판 3~4개·사진/지도 낙서 없음·실제 게티 번호·카드/구장 인포 판 낙서 고정 형식·`말자막 | 읽기 | 틀 | 화면 내용` 4열 + `subtitles.txt` + `tts.txt`)을 `notes/sports_writing_guide.md` 6장에 반영했습니다.
-- `shorts/2026-12-13/`에 **NBA 5편(`nba-2`~`nba-6`), MLB 6편(`mlb-1`~`mlb-6`), NFL 6편(`nfl-1`~`nfl-6`), EPL 6편(`epl-1`~`epl-6`) 총 23편**을 새 규격으로 작성·검증 완료해 올렸습니다(기존 `nba/` 포함 총 24편).
-  - 전 편 `script.md`(4열) + `subtitles.txt` + `tts.txt` 포함, 말자막 16자·한글 13자 이내 & 실제 Getty Images 번호 확인 완료.
+- `shorts/2026-12-13/`에 **NBA 5편(`nba-2`~`nba-6`), MLB 6편(`mlb-1`~`mlb-6`), NFL 6편(`nfl-1`~`nfl-6`), EPL 6편(`epl-1`~`epl-6`) 총 23편**을 4열 규격으로 작성·검증 완료해 올렸습니다(기존 `nba/` 포함 총 24편).
+- 이후 **BGM 전용 쇼츠 개편 규격**(목소리·TTS 읽기 열·`tts.txt` 없음, 25~35줄·자막 끝 쉼표 금지, 사진 판 2줄마다 게티 3~5장 교체, `사진→인포→사진→인포→사진` 빈도 확대, 인포 판 줄마다 한 자리 필기 지시)을 `notes/sports_writing_guide.md` 6장과 매일 오전 8시 스케줄에 최신 반영했습니다.
