@@ -3,7 +3,7 @@
 """2틀(사진·지도) 쇼츠 원고 검증기 — 스포츠 쇼츠 / 국제 이슈 쇼츠 공용
 
 사용법
-  python notes/validate_shorts_2frame.py                          # shorts/ 아래 모든 날짜·리그
+  python notes/validate_shorts_2frame.py                          # 가장 최근 날짜 전 편
   python notes/validate_shorts_2frame.py --date 2026-12-14
   python notes/validate_shorts_2frame.py --date 2026-12-14 --league nba
   python notes/validate_shorts_2frame.py --world                  # world-shorts/ 아래 모든 날짜
@@ -30,6 +30,24 @@ COUNTRIES = ["USA", "FRANCE", "JAPAN", "CANADA", "CHINA", "GERMANY", "BRITAIN", 
 ELEM_KEYS = {"○": "○", "_": "_", "왕관": "왕관", "X": "X", "순위:": "순위", "막대:": "막대",
              "코트:": "코트", "vs:": "vs"}
 HANGUL = re.compile(r"[\uac00-\ud7a3]")
+LICENSE = re.compile(r"(Public domain|퍼블릭|public domain|CC0|CC BY|PD-US|PD\b)")
+COMMONS_URL = ("https://commons.wikimedia.org/wiki/File:",
+               "https://upload.wikimedia.org/",
+               "https://thumb.wikimedia.org/")
+
+
+def has_license(cell, name, script):
+    """라이선스는 화면 칸 또는 `## 사진 출처` 절(파일명이 있는 줄)에서 찾는다."""
+    if LICENSE.search(cell):
+        return True
+    if "## 사진 출처" not in script:
+        return False
+    sec = script.split("## 사진 출처", 1)[1].split("\n## ", 1)[0]
+    probe = name.split(".")[0][:20]
+    for line in sec.splitlines():
+        if probe and probe in line and LICENSE.search(line):
+            return True
+    return False
 
 
 def hnum(s):
@@ -141,29 +159,30 @@ def check_dir(d, world=False, legacy_slots=False):
         if not key or key.startswith(("같은 사진", "같은 파일")):
             errs.append(f"사진 {start}행 화면 칸이 비어 있음")
         if world:
-            if re.search(r"\d{6,}", key) or "Getty" in key or "게티" in key:
+            if "Getty" in key or "게티" in key or "gettyimages" in key:
                 errs.append(f"국제 이슈 사진 칸에 게티 표기 금지: {key[:40]}")
-            has_file = "File:" in key
-            if not has_file:
+            m = re.search(r"File:(.+?)\s+—\s+(\S+)", key)
+            if not m:
                 if legacy_slots and re.match(r"^사진\s*\d+", key):
                     pass
                 else:
-                    errs.append(f"위키미디어 파일명(File:...) 없음: {key[:40]}")
+                    errs.append(f"커먼즈 형식 아님(`사진 N · File:파일명 — URL`): {key[:50]}")
             else:
-                if not re.search(r"commons\.wikimedia\.org|upload\.wikimedia\.org", key):
-                    errs.append(f"커먼즈 URL 없음: {key[:40]}")
-                if not re.search(r"(PD|CC0|CC BY|퍼블릭|public domain|Public Domain)", key):
-                    errs.append(f"라이선스 표기 없음(PD·CC0·CC BY 등): {key[:40]}")
-                if not re.search(r"\.(jpg|jpeg|png|svg|webp|tif|tiff)", key, re.I):
-                    warns.append(f"파일 확장자 확인: {key[:40]}")
+                name, url = m.group(1).strip(), m.group(2).strip()
+                if not url.startswith(COMMONS_URL):
+                    errs.append(f"커먼즈 URL 아님: {url[:60]}")
+                if not has_license(key, name, script):
+                    errs.append(f"라이선스 표기 없음(칸 또는 ## 사진 출처): {name[:50]}")
+                if not re.search(r"\.(jpg|jpeg|png|svg|webp|tif|tiff)", name, re.I):
+                    warns.append(f"파일 확장자 확인: {name[:50]}")
         else:
             if not re.search(r"\b\d{9,10}\b", key):
                 errs.append(f"게티 번호 없음: {key[:40]}")
             if re.search(r'낙서\s*"', key):
                 errs.append(f"사진 칸에 낙서 지시: {key[:40]}")
     if world:
-        files = [m.group(1) for k, _, _ in slots
-                 for m in [re.search(r"File:([^\s\]|)]+)", k)] if m]
+        files = [m.group(1).strip() for k, _, _ in slots
+                 for m in [re.search(r"File:(.+?)\s+—", k)] if m]
         if len(files) != len(set(files)):
             dup = sorted({x for x in files if files.count(x) > 1})
             errs.append(f"같은 커먼즈 파일 재사용 {dup}")
@@ -264,7 +283,9 @@ def main():
         else:
             dirs = [day] if a.world else sorted(p for p in day.iterdir() if p.is_dir())
     else:
-        dirs = sorted(p for p in base.glob("*/*") if p.is_dir())
+        days = sorted(p for p in base.glob("*") if p.is_dir())
+        day = days[-1] if days else base
+        dirs = [day] if a.world else sorted(p for p in day.iterdir() if p.is_dir())
     dirs = [d for d in dirs if (d / "script.md").exists()]
     if not dirs:
         print("검증할 원고 폴더가 없습니다.")
