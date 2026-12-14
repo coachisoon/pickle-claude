@@ -623,7 +623,7 @@ https://commons.wikimedia.org/w/api.php?action=query&generator=search
 | 11 | 낙서 문자 | 영어·숫자만(코트 자리명 예외), 26자 이하 |
 | 12 | 지도 표기 | 스포츠=리그 팀 약자, 국제=국가명 |
 | 13 | 출처 | 스포츠는 `## 출처` 필수 |
-| 14 | tts | `tts.txt` 없음, `| 읽기 |` 열 없음 |
+| 14 | tts | `tts.txt` 없음, `읽기` 열 없음 |
 
 ### 7-3. 검증기 사용법
 
