@@ -1,5 +1,31 @@
 # to_claude.md
 
+## 2026-12-15 영화 쇼츠 1편 — 새 채널 `movie-shorts/` (TMDB 사진 방식)
+
+치순님 요청으로 **2틀(사진·지도) 영화 쇼츠 1편**을 `movie-shorts/2026-12-15/`에 올렸습니다(`script.md` 3열 표 + `subtitles.txt` 33줄, `tts.txt` 없음). 영화 채널은 이번이 첫 편이고, 사진은 게티가 아니라 **TMDB 백드롭**을 씁니다.
+
+- **주제(총론)**: "중국이 더 벌어도 덜 남는다 — 티켓 25%의 벽". 분노의 질주 8이 중국에서 3억 9,280만 달러(미국 2억 2,600만)를 벌었는데도, 중국 수익배분 25% 때문에 스튜디오에 남은 돈은 미국 쪽이 2,160만 달러 더 많다. 왜 25%인가 — 수입 쿼터 34편과 자국 영화 79.67%의 시장. 그 구조가 만든 제작비 판단(존 카터·한 솔로)과 한국의 73일 스크린 쿼터까지 이어 붙였습니다.
+- **핵심 수치(전부 원자료 확인, 파생 값은 직접 계산)**
+  - 분노의 질주: 더 익스트림(2017) — 제작비 2억 5,000만 / 미국·캐나다 2억 2,600만 8,385 / 중국 3억 9,280만 7,017 / 세계 12억 3,600만 9,236 (Box Office Mojo `tt4630562`)
+  - 어벤져스: 엔드게임(2019) — 중국 6억 5,545만 7,724 (BOM `tt4154796`) / 존 카터(2012) — 제작비 2억 5,000만, 세계 2억 8,414만 (BOM `tt0401729`) / 한 솔로(2018) — 제작비 2억 7,500만, 중국 1,647만 3,217 (BOM `tt3778644`)
+  - 중국 25%: 미·중 WTO 양해각서(2012-04-25, state.gov PDF) "the U.S. enterprise will be allocated 25 percent of gross box office receipts", 연 34편(20편+강화포맷 14편)
+  - 미국 53% / 기타 해외 41%: Stephen Follows 29편 실측, PBS Frontline 50~55%, Mark Litwak 53%
+  - 중국 2025년: 총 518.32억 위안, 자국 영화 79.67%, 1위 《哪吒之魔童闹海》(국가영화국 2026-01-01 발표·신화사) / 세계 2위 시장(US/Canada 88.7억 달러 vs 중국 74억 달러, Gower Street 2026-01-06·Deadline)
+  - 한국: 영비법 제40조·시행령 제19조 연간 상영일수 1/5(73일), 2006-07-01부터
+  - 계산식은 원고 `## 출처` 끝에 그대로 적어 두었습니다(미국 53%·해외 41%·중국 25%, P&A 제외).
+- **구성**: 33줄 · 사진 16 / 지도 17(장면 5개: USA·CHINA·KOREA) · 말자막 6~15자 · 마지막 두 줄 "중국의 25%가 갑질일까요 / 자국 영화 보호일까요".
+- **TMDB 사진 7장**(`## 사진 출처 (TMDB)` 절에 작품명·페이지·원본 URL·해상도·세로 크롭 결과까지 정리, 전부 HTTP 200 확인)
+  1. 분노의 질주: 더 익스트림 (TMDB 337339) — `https://image.tmdb.org/t/p/original/3IJ8kG8i84PncXkSovu0PaZQfjM.jpg` (3840×2160)
+  2. 어벤져스: 엔드게임 (TMDB 299534) — `https://image.tmdb.org/t/p/original/91iy9F1JOG1dvM6M6JNYgvScZpK.jpg` (2986×1680)
+  3. 너자 2 (TMDB 980477) — `https://image.tmdb.org/t/p/original/8btfz81bOJ2lC7cujYBTw03wzg3.jpg` (1920×1080)
+  4. 존 카터: 바숨 전쟁의 서막 (TMDB 49529) — `https://image.tmdb.org/t/p/original/hj5RynBrJB1Wlz84t3lJj9DuTJh.jpg` (1920×1080)
+  5. 한 솔로: 스타워즈 스토리 (TMDB 348350) — `https://image.tmdb.org/t/p/original/pH0rtDSgBM98Ho8HgiEq8topsxL.jpg` (3840×2160)
+  6. 기생충 (TMDB 496243) — `https://image.tmdb.org/t/p/original/TU9NIjwzjoKPwQHoHshkFcQUCG.jpg` (2732×1536)
+  7. 시네마 천국 (TMDB 11216) — `https://image.tmdb.org/t/p/original/fYYEqSkCfXLStEoo9DhiYALKpDc.jpg` (2769×1557)
+  - 6번은 백드롭 중 얼굴이 모자이크된 컷이 많아 실제 스틸 중 깨끗한 컷으로 골랐습니다. 세로 9:16 가운데 크롭에서 주인공이 남는 것까지 확인했고, 사진 판에는 낙서를 얹지 않습니다.
+- **검증**: `python3 notes/validate_shorts_movie.py --date 2026-12-15 --check-images` → **RESULT: PASS**(33줄·오류 0·경고 0·이미지 7장 200). 기존 `validate_shorts_2frame.py`로 돌리면 사진 칸 게티 번호 검사 7건만 ERR로 남고 나머지 항목(줄 수·틀·비율·자막 길이·쉼표·`subtitles.txt` 일치·사진 자리 2~3줄·지도 장면 3~5줄·요소 2종·낙서 영문숫자·국가 표기·출처)은 전부 통과합니다. 그래서 영화용 검증기 `notes/validate_shorts_movie.py`를 새로 추가했습니다(TMDB 형식·이미지 URL HTTP 200까지 확인, `--check-images`).
+- **지도 표기**: 팀 약자 대신 국가 `USA`·`CHINA`·`KOREA`. 낙서는 `_`·`○`·`vs:`·`막대:`만 사용.
+
 ## 2026-12-16 국제 이슈 쇼츠 2편 — 플라자 합의(1985-09-22)
 
 `world-shorts/2026-12-16/`에 미국 정치 두 번째 편을 올렸습니다(`script.md` 3열 표 + `subtitles.txt` 35줄, `tts.txt` 없음).
