@@ -39,6 +39,7 @@
   - **주의 1 — 저작자 표시**: `사진 3`만 CC BY-SA 4.0이라 업로드 설명란에 `Photo: Andrzej Barabasz (Chepry), CC BY-SA 4.0, via Wikimedia Commons`를 넣어야 합니다. 나머지 6장은 Public Domain이라 표시 의무는 없습니다.
   - **주의 2 — 촬영연도**: 1971년 8월 15일 연설 장면 자체는 커먼즈에 라이선스가 확실한 파일이 없어 넣지 않았습니다. 사진 2는 1966년, 사진 7은 1963년, 사진 4는 1972년 사진이고 화면에 촬영연도를 쓰지 않으므로 "그날 밤의 사진"으로 읽히지 않게 해 두었습니다. 그날 밤 연설 컷이 필요하면 다른 소스에서 따로 구해 주세요.
   - 원본 파일은 각 커먼즈 페이지의 `Original file` 링크에서 받으시면 됩니다(전부 2000px 이상, 세로 4K 크롭 가능).
+  - TIFF 3장(사진 4·5·6)은 그대로 렌더러에 물리면 깨지는 경우가 있어, 커먼즈가 렌더해 주는 JPEG(1920px) 직링크를 썼으면 합니다: `https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Richard_M._Nixon_standing_in_front_of_a_window_inside_the_Camp_David_lodge._-_NARA_-_194468.tif/lossy-page1-1920px-Richard_M._Nixon_standing_in_front_of_a_window_inside_the_Camp_David_lodge._-_NARA_-_194468.tif.jpg` (사진 4) · `https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Richard_M._Nixon_press_conference_-_NARA_-_194712.tif/lossy-page1-1920px-Richard_M._Nixon_press_conference_-_NARA_-_194712.tif.jpg` (사진 5) · `https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Portrait_of_John_Connally%2C_Secretary_of_the_Treasury_-_NARA_-_194732.tif/lossy-page1-1920px-Portrait_of_John_Connally%2C_Secretary_of_the_Treasury_-_NARA_-_194732.tif.jpg` (사진 6). 4장(사진 1·2·3·7)은 JPG 원본이라 `upload.wikimedia.org/wikipedia/commons/...` 원본 링크 그대로 쓰면 됩니다.
 
 ## 2026-12-14
 - 오늘자 씬봤드 명작 영화 리뷰 3편(`scene/2026-12-14/1~3.json`), 영화 쓰레드 3편(`threads/2026-12-14/1~3.json`)을 올렸습니다.
