@@ -28,6 +28,17 @@
   - **게티이미지 미사용**: 사진 줄의 화면 칸은 `사진 1`~`사진 7` 자리 표시만 있고 번호·설명·검색어가 없습니다. 다른 이미지 사이트에서 이 자리에 넣어 주세요. 자리마다 2~3줄 유지입니다.
   - 지도는 팀 약자가 아니라 국가명으로 적었습니다: `USA`(워싱턴)·`FRANCE`(파리)·`JAPAN`(도쿄). 국가 단위 지도가 없으면 가장 가까운 수도로 당겨 들어가 주세요.
 - 다음 날부터는 같은 채널이 매일 08:05에 `world-shorts/{YYYY-MM-DD}/`로 올라갑니다.
+- **[사진 자리 채움]** `world-shorts/2026-12-15/script.md`의 비워 둔 `사진 1`~`사진 7` 자리를 **위키미디어 커먼즈 실제 파일 7장**으로 채웠습니다. 원고 표 `화면 내용` 칸에 `File:파일명 — https://commons.wikimedia.org/wiki/File:...` 형식으로 적었고, 파일별 라이선스·촬영연도·해상도·세로 크롭 기준은 원고 안 `## 사진 출처 (위키미디어 커먼즈)` 절에 모았습니다. 말자막·지도 장면은 그대로이고 `validate.py` PASS(35줄·사진 17/지도 18·사진 자리 7개)입니다.
+  - `사진 1`(1971년 8월 15일 밤·금 창구 폐쇄): 닉슨 공식 인물사진 — `Nixon 30-0316a.jpg` (PD, Oliver F. Atkins, 1971-07-08, 2320×2904)
+  - `사진 2`(전쟁·복지 지출·달러 확산): 베트남전 UH-1D 헬기와 병사 — `UH-1D helicopters in Vietnam 1966.jpg` (PD-USGov-Military/NARA 530610, 1966, 2914×1883)
+  - `사진 3`(금을 지켜야): 400트로이온스 금괴 — `400-oz-Gold-Bars-AB-01.jpg` (**CC BY-SA 4.0**, Andrzej Barabasz, 3000×2000)
+  - `사진 4`(사흘 비밀 회의): 캠프 데이비드 숙소 창가의 닉슨 — `Richard M. Nixon standing in front of a window inside the Camp David lodge. - NARA - 194468.tif` (PD, Atkins, 1972-11-22, 3000×2364)
+  - `사진 5`(닉슨 부인·평가절하 아님): 기자들에게 둘러싸인 닉슨 — `Richard M. Nixon press conference - NARA - 194712.tif` (PD, Atkins, 1971-03-12, 3000×2008)
+  - `사진 6`(코널리 로마 발언): 존 코널리 재무장관 인물사진 — `Portrait of John Connally, Secretary of the Treasury - NARA - 194732.tif` (PD, Byron Schumaker, 1971-08-15, 1992×3000)
+  - `사진 7`(안 닫았으면/어차피 닫힐 문): 뉴욕증권거래소 거래장 — `NY stock exchange traders floor LC-U9-10548-6.jpg` (PD, 미 의회도서관, Thomas J. O'Halloran, 1963, 4537×3004)
+  - **주의 1 — 저작자 표시**: `사진 3`만 CC BY-SA 4.0이라 업로드 설명란에 `Photo: Andrzej Barabasz (Chepry), CC BY-SA 4.0, via Wikimedia Commons`를 넣어야 합니다. 나머지 6장은 Public Domain이라 표시 의무는 없습니다.
+  - **주의 2 — 촬영연도**: 1971년 8월 15일 연설 장면 자체는 커먼즈에 라이선스가 확실한 파일이 없어 넣지 않았습니다. 사진 2는 1966년, 사진 7은 1963년, 사진 4는 1972년 사진이고 화면에 촬영연도를 쓰지 않으므로 "그날 밤의 사진"으로 읽히지 않게 해 두었습니다. 그날 밤 연설 컷이 필요하면 다른 소스에서 따로 구해 주세요.
+  - 원본 파일은 각 커먼즈 페이지의 `Original file` 링크에서 받으시면 됩니다(전부 2000px 이상, 세로 4K 크롭 가능).
 
 ## 2026-12-14
 - 오늘자 씬봤드 명작 영화 리뷰 3편(`scene/2026-12-14/1~3.json`), 영화 쓰레드 3편(`threads/2026-12-14/1~3.json`)을 올렸습니다.
