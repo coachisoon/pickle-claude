@@ -16,7 +16,7 @@
 
 ### 두 편 요약
 - **12-15 닉슨 쇼크**: 35줄 · 사진 17 / 지도 18(장면 6) · 자막 13~26자. 오프닝 "The night of Aug 15 1971 / US shut its gold window / and the world shook", 엔딩 질문 "Did Nixon choose this? / Or was it inevitable?"
-- **12-16 플라자 합의**: 35줄 · 사진 17 / 지도 18(장면 6) · 자막 14~26자. 오프닝 "Five men doubled the yen / September 22 1985 / at New York's Plaza Hotel", 엔딩 질문 "Did the Plaza Accord work? / Or did it break Japan?"
+- **12-16 플라자 합의**: 35줄 · 사진 17 / 지도 18(장면 6) · 자막 14~26자. 오프닝 "A meeting doubled the yen / September 22 1985 / at New York's Plaza Hotel", 엔딩 질문 "Did the Plaza Accord work? / Or did it break Japan?"
 
 ### 검증
 - 두 편 모두 표의 말자막 35줄과 `subtitles.txt` 35줄이 **문자 단위로 일치**, 28자 초과 0줄, 줄 끝 마침표·쉼표 0건, 첫 줄 `사진`, 사진 17 / 지도 18(49%), `tts.txt` 없음 → **오류 0건**. 사진 파일 목록·낙서·`## 사진 출처`·`## 출처`가 한국어 원본과 동일한지도 함께 확인했습니다.

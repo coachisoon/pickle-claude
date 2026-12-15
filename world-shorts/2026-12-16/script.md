@@ -37,7 +37,7 @@
 
 | 말자막 | 틀 | 화면 내용 |
 | --- | --- | --- |
-| Five men doubled the yen | 사진 | 사진 1 · File:New York - Manhattan - Plaza Hotel.jpg — https://commons.wikimedia.org/wiki/File:New_York_-_Manhattan_-_Plaza_Hotel.jpg |
+| A meeting doubled the yen | 사진 | 사진 1 · File:New York - Manhattan - Plaza Hotel.jpg — https://commons.wikimedia.org/wiki/File:New_York_-_Manhattan_-_Plaza_Hotel.jpg |
 | September 22 1985 | 사진 | 사진 1 · File:New York - Manhattan - Plaza Hotel.jpg — https://commons.wikimedia.org/wiki/File:New_York_-_Manhattan_-_Plaza_Hotel.jpg |
 | at New York's Plaza Hotel | 사진 | 사진 1 · File:New York - Manhattan - Plaza Hotel.jpg — https://commons.wikimedia.org/wiki/File:New_York_-_Manhattan_-_Plaza_Hotel.jpg |
 | A $212 billion deficit | 지도 | USA · 낙서 "BUDGET -$212B ○" |
