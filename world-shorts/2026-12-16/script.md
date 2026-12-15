@@ -1,6 +1,8 @@
-# 미국 정치 쇼츠 2편: 1985년 9월 22일 플라자 호텔 — 엔화를 두 배로 만든 다섯 나라 (플라자 합의)
+# World Shorts 2: September 22, 1985 at the Plaza Hotel — The Five Countries That Doubled the Yen (Plaza Accord)
 
-> 주제: 1985년 9월 22일 일요일, 뉴욕 플라자 호텔에 미국·일본·서독·영국·프랑스 G5 재무장관과 중앙은행 총재가 모여 "주요 비달러 통화의 질서 있는 추가 절상"에 합의한 날. 미국은 레이건 감세와 국방비로 재정적자 2,123억 달러, 경상수지 적자 1,182억 달러를 안고 있었고 일본과의 상품수지 적자만 462억 달러였다. 6주 동안 다섯 나라가 81억 달러를 팔아 엔은 14% 절상됐고, 240엔이던 엔/달러는 1987년 말 121엔으로 27개월 만에 반토막이 났다. 그런데 미국 경상수지 적자는 1987년 1,607억 달러로 오히려 늘었고, 일본은 금리를 5%에서 2.5%로 내린 뒤 6대도시 상업지 지가 3.9배·니케이 3배의 버블을 만들었다. 1989년 12월 29일 38,916에 정점을 찍은 니케이가 그 정점을 되찾는 데 걸린 시간은 34년이었다. "그때 그런 일이 있었다" 식의 비시의성 미국 정치·경제사 편.
+> Topic: On Sunday, September 22, 1985, the G5 finance ministers and central bank governors of the US, Japan, West Germany, Britain and France met at New York's Plaza Hotel and agreed to "some further orderly appreciation of the main non-dollar currencies." The US was carrying a $212.3 billion budget deficit from Reagan's tax cuts and defense spending and a $118.2 billion current account deficit — $46.2 billion of it in goods with Japan alone. Over six weeks the five countries sold $8.1 billion, the yen climbed 14%, and the dollar fell from 240 yen to 121 yen by the end of 1987 — half in 27 months. Yet the US current account deficit grew to $160.7 billion by 1987, and Japan, after cutting rates from 5% to 2.5%, built a bubble of 3.9x commercial land prices in six major cities and a 3x Nikkei. The Nikkei peaked at 38,916 on December 29, 1989 and took 34 years to reach that peak again. An evergreen piece of American political and economic history — not a timely news item.
+
+> Language: **English edition** — the summary and the spoken subtitles (`subtitles.txt`) are English, while the red map scribbles, the Commons photos and the sources are identical to the Korean edition. Subtitles break at **12~26 characters a line, 28 at most including spaces**, so the same font at the same size on a phone screen fits one line exactly as the Korean edition did.
 
 > 규격: 세로 4K(2160×3840), 24fps · 35문장 · 지도 6장면 · 약 70초 · 목소리 없음(줌인 '휙' 소리만)
 
@@ -10,7 +12,7 @@
 
 > 데이터 기준: 2026-12-15 확인 — FRED(연준 H.10·BEA·OMB·IMF IFS), 미 상무부 Census, 일본 부동산연구소, IMF WEO, 플라자 합의문 원문, UPI 1985-09-22, Baker Institute
 
-> 댓글 참전: 플라자의 목적(달러 조정·보호주의 차단)은 달성됐고 1988년 미국 경상수지 적자는 1,212억 달러로 줄었다는 쪽과, 3년 동안 적자는 오히려 늘었고 일본에는 버블과 34년을 남겼다는 쪽. 마지막 두 줄이 "성공이었나 / 일본을 망친 결정이었나" 질문이다.
+> 댓글 참전: 플라자의 목적(달러 조정·보호주의 차단)은 달성됐고 1988년 미국 경상수지 적자는 1,212억 달러로 줄었다는 쪽과, 3년 동안 적자는 오히려 늘었고 일본에는 버블과 34년을 남겼다는 쪽. 마지막 두 줄이 영어판에서 "Was the Plaza Accord a win? / Or did it break Japan?" 질문이다.
 
 ## 화면 구성 요약
 
@@ -35,41 +37,41 @@
 
 | 말자막 | 틀 | 화면 내용 |
 | --- | --- | --- |
-| 엔화를 두 배로 만든 회의 | 사진 | 사진 1 · File:New York - Manhattan - Plaza Hotel.jpg — https://commons.wikimedia.org/wiki/File:New_York_-_Manhattan_-_Plaza_Hotel.jpg |
-| 1985년 9월 22일 | 사진 | 사진 1 · File:New York - Manhattan - Plaza Hotel.jpg — https://commons.wikimedia.org/wiki/File:New_York_-_Manhattan_-_Plaza_Hotel.jpg |
-| 뉴욕 플라자 호텔이었습니다 | 사진 | 사진 1 · File:New York - Manhattan - Plaza Hotel.jpg — https://commons.wikimedia.org/wiki/File:New_York_-_Manhattan_-_Plaza_Hotel.jpg |
-| 재정적자 2,123억 달러 | 지도 | USA · 낙서 "BUDGET -$212B ○" |
-| 경상수지 1,182억 적자 | 지도 | USA · 같은 줄 옆 낙서 "CURRENT -$118B _" |
-| 일본과의 적자 462억 | 지도 | USA · 같은 줄 옆 낙서 "JAPAN GOODS -$46B" |
-| 다음 날 무역 연설이 | 사진 | 사진 2 · File:Ronald Reagan 1985 presidential portrait.jpg — https://commons.wikimedia.org/wiki/File:Ronald_Reagan_1985_presidential_portrait.jpg |
-| 예정돼 있었습니다 | 사진 | 사진 2 · File:Ronald Reagan 1985 presidential portrait.jpg — https://commons.wikimedia.org/wiki/File:Ronald_Reagan_1985_presidential_portrait.jpg |
-| 의회는 관세 법안을 | 지도 | USA 새 장면 · 낙서 "CONGRESS 1985" |
-| 쌓아 두고 있었죠 | 지도 | USA · 같은 줄 옆 낙서 "TARIFF BILLS _" |
-| 다섯 나라만 불렀습니다 | 지도 | USA · 같은 줄 옆 낙서 "G5 ONLY ○" |
-| 베이커가 회의를 불렀죠 | 사진 | 사진 3 · File:James A. Baker III, U.S. Secretary of State (2380044355).jpg — https://commons.wikimedia.org/wiki/File:James_A._Baker_III,_U.S._Secretary_of_State_(2380044355).jpg |
-| 다섯 시간이 걸렸습니다 | 사진 | 사진 3 · File:James A. Baker III, U.S. Secretary of State (2380044355).jpg — https://commons.wikimedia.org/wiki/File:James_A._Baker_III,_U.S._Secretary_of_State_(2380044355).jpg |
-| 6주 동안 81억 달러를 | 지도 | GERMANY · 낙서 "SOLD $8.1B IN 6 WKS _" |
-| 함께 팔아치웠죠 | 지도 | GERMANY · 같은 줄 옆 낙서 "순위: YEN 14.0, DM 10.5" |
-| 엔은 14% 올랐습니다 | 지도 | GERMANY · 같은 줄 옆 낙서 "PLAN 10-12% ○" |
-| 볼커가 말했죠 | 사진 | 사진 4 · File:Eccles Building (26088200676).jpg — https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg |
-| 급하게 내리진 말자고 | 사진 | 사진 4 · File:Eccles Building (26088200676).jpg — https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg |
-| 달러는 240엔이었죠 | 지도 | JAPAN · 낙서 "240 JPY SEP 85" |
-| 1987년 121엔으로 | 지도 | JAPAN · 같은 줄 옆 낙서 "121 JPY DEC 87 ○" |
-| 27개월 만에 반토막 | 지도 | JAPAN · 같은 줄 옆 낙서 "HALF IN 27 MOS _" |
-| 일본이 금리를 내렸죠 | 사진 | 사진 5 · File:Bank of Japan building (51698).jpg — https://commons.wikimedia.org/wiki/File:Bank_of_Japan_building_(51698).jpg |
-| 5%에서 2.5%까지 | 사진 | 사진 5 · File:Bank of Japan building (51698).jpg — https://commons.wikimedia.org/wiki/File:Bank_of_Japan_building_(51698).jpg |
-| 그런데 경상수지는 | 지도 | USA 새 장면 · 낙서 "AFTER PLAZA" |
-| 1,607억으로 늘었죠 | 지도 | USA · 같은 줄 옆 낙서 "C/A -$161B ○" |
-| 1988년에야 줄었죠 | 지도 | USA · 같은 줄 옆 낙서 "1988 -$121B _" |
-| 돈이 도쿄로 몰렸죠 | 사진 | 사진 6 · File:Street view of Tokyo in December 1988.jpg — https://commons.wikimedia.org/wiki/File:Street_view_of_Tokyo_in_December_1988.jpg |
-| 상업지 땅값이 3.9배 | 사진 | 사진 6 · File:Street view of Tokyo in December 1988.jpg — https://commons.wikimedia.org/wiki/File:Street_view_of_Tokyo_in_December_1988.jpg |
-| 니케이는 세 배가 됐죠 | 지도 | JAPAN 새 장면 · 낙서 "NIKKEI 3.07X ○" |
-| 38,916이 정점이었죠 | 지도 | JAPAN · 같은 줄 옆 낙서 "PEAK 38,916 DEC 29 1989" |
-| 그 뒤 63%가 빠졌죠 | 지도 | JAPAN · 같은 줄 옆 낙서 "1992 -63% _" |
-| 정점을 되찾기까지 | 사진 | 사진 7 · File:Tokyo Stock Exchange Main Building, at Nihonbashi-Kabutocho, Chuo, Tokyo (2019-01-02) 01.jpg — https://commons.wikimedia.org/wiki/File:Tokyo_Stock_Exchange_Main_Building,_at_Nihonbashi-Kabutocho,_Chuo,_Tokyo_(2019-01-02)_01.jpg |
-| 34년이 걸렸습니다 | 사진 | 사진 7 · File:Tokyo Stock Exchange Main Building, at Nihonbashi-Kabutocho, Chuo, Tokyo (2019-01-02) 01.jpg — https://commons.wikimedia.org/wiki/File:Tokyo_Stock_Exchange_Main_Building,_at_Nihonbashi-Kabutocho,_Chuo,_Tokyo_(2019-01-02)_01.jpg |
-| 플라자 합의는 성공이었나요 | 사진 | 사진 8 · File:Shinjuku Skyline (40791984045).jpg — https://commons.wikimedia.org/wiki/File:Shinjuku_Skyline_(40791984045).jpg |
-| 일본을 망친 결정이었나요 | 사진 | 사진 8 · File:Shinjuku Skyline (40791984045).jpg — https://commons.wikimedia.org/wiki/File:Shinjuku_Skyline_(40791984045).jpg |
+| Five men doubled the yen | 사진 | 사진 1 · File:New York - Manhattan - Plaza Hotel.jpg — https://commons.wikimedia.org/wiki/File:New_York_-_Manhattan_-_Plaza_Hotel.jpg |
+| September 22 1985 | 사진 | 사진 1 · File:New York - Manhattan - Plaza Hotel.jpg — https://commons.wikimedia.org/wiki/File:New_York_-_Manhattan_-_Plaza_Hotel.jpg |
+| at New York's Plaza Hotel | 사진 | 사진 1 · File:New York - Manhattan - Plaza Hotel.jpg — https://commons.wikimedia.org/wiki/File:New_York_-_Manhattan_-_Plaza_Hotel.jpg |
+| A $212 billion deficit | 지도 | USA · 낙서 "BUDGET -$212B ○" |
+| $118 billion in the red | 지도 | USA · 같은 줄 옆 낙서 "CURRENT -$118B _" |
+| $46 billion lost to Japan | 지도 | USA · 같은 줄 옆 낙서 "JAPAN GOODS -$46B" |
+| A trade speech next day | 사진 | 사진 2 · File:Ronald Reagan 1985 presidential portrait.jpg — https://commons.wikimedia.org/wiki/File:Ronald_Reagan_1985_presidential_portrait.jpg |
+| was already scheduled | 사진 | 사진 2 · File:Ronald Reagan 1985 presidential portrait.jpg — https://commons.wikimedia.org/wiki/File:Ronald_Reagan_1985_presidential_portrait.jpg |
+| Congress kept drafting | 지도 | USA 새 장면 · 낙서 "CONGRESS 1985" |
+| tariff bills piling up | 지도 | USA · 같은 줄 옆 낙서 "TARIFF BILLS _" |
+| so only five were called | 지도 | USA · 같은 줄 옆 낙서 "G5 ONLY ○" |
+| Baker called the meeting | 사진 | 사진 3 · File:James A. Baker III, U.S. Secretary of State (2380044355).jpg — https://commons.wikimedia.org/wiki/File:James_A._Baker_III,_U.S._Secretary_of_State_(2380044355).jpg |
+| five hours of closed talks | 사진 | 사진 3 · File:James A. Baker III, U.S. Secretary of State (2380044355).jpg — https://commons.wikimedia.org/wiki/File:James_A._Baker_III,_U.S._Secretary_of_State_(2380044355).jpg |
+| Sold $8.1B in six weeks | 지도 | GERMANY · 낙서 "SOLD $8.1B IN 6 WKS _" |
+| the yen climbed 14% | 지도 | GERMANY · 같은 줄 옆 낙서 "순위: YEN 14.0, DM 10.5" |
+| against a 10-12% plan | 지도 | GERMANY · 같은 줄 옆 낙서 "PLAN 10-12% ○" |
+| Volcker had one warning | 사진 | 사진 4 · File:Eccles Building (26088200676).jpg — https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg |
+| don't rush the drop | 사진 | 사진 4 · File:Eccles Building (26088200676).jpg — https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg |
+| The dollar sat at 240 yen | 지도 | JAPAN · 낙서 "240 JPY SEP 85" |
+| By December 1987: 121 | 지도 | JAPAN · 같은 줄 옆 낙서 "121 JPY DEC 87 ○" |
+| half gone in 27 months | 지도 | JAPAN · 같은 줄 옆 낙서 "HALF IN 27 MOS _" |
+| Japan cut rates | 사진 | 사진 5 · File:Bank of Japan building (51698).jpg — https://commons.wikimedia.org/wiki/File:Bank_of_Japan_building_(51698).jpg |
+| 5% down to 2.5% | 사진 | 사진 5 · File:Bank of Japan building (51698).jpg — https://commons.wikimedia.org/wiki/File:Bank_of_Japan_building_(51698).jpg |
+| Yet the current account | 지도 | USA 새 장면 · 낙서 "AFTER PLAZA" |
+| widened to $161 billion | 지도 | USA · 같은 줄 옆 낙서 "C/A -$161B ○" |
+| not until 1988 | 지도 | USA · 같은 줄 옆 낙서 "1988 -$121B _" |
+| Money poured into Tokyo | 사진 | 사진 6 · File:Street view of Tokyo in December 1988.jpg — https://commons.wikimedia.org/wiki/File:Street_view_of_Tokyo_in_December_1988.jpg |
+| commercial land 3.9 times | 사진 | 사진 6 · File:Street view of Tokyo in December 1988.jpg — https://commons.wikimedia.org/wiki/File:Street_view_of_Tokyo_in_December_1988.jpg |
+| the Nikkei tripled | 지도 | JAPAN 새 장면 · 낙서 "NIKKEI 3.07X ○" |
+| 38,916 on Dec 29 1989 | 지도 | JAPAN · 같은 줄 옆 낙서 "PEAK 38,916 DEC 29 1989" |
+| then -63% by 1992 | 지도 | JAPAN · 같은 줄 옆 낙서 "1992 -63% _" |
+| It took 34 years | 사진 | 사진 7 · File:Tokyo Stock Exchange Main Building, at Nihonbashi-Kabutocho, Chuo, Tokyo (2019-01-02) 01.jpg — https://commons.wikimedia.org/wiki/File:Tokyo_Stock_Exchange_Main_Building,_at_Nihonbashi-Kabutocho,_Chuo,_Tokyo_(2019-01-02)_01.jpg |
+| to reach that peak again | 사진 | 사진 7 · File:Tokyo Stock Exchange Main Building, at Nihonbashi-Kabutocho, Chuo, Tokyo (2019-01-02) 01.jpg — https://commons.wikimedia.org/wiki/File:Tokyo_Stock_Exchange_Main_Building,_at_Nihonbashi-Kabutocho,_Chuo,_Tokyo_(2019-01-02)_01.jpg |
+| Did the Plaza Accord work? | 사진 | 사진 8 · File:Shinjuku Skyline (40791984045).jpg — https://commons.wikimedia.org/wiki/File:Shinjuku_Skyline_(40791984045).jpg |
+| Or did it break Japan? | 사진 | 사진 8 · File:Shinjuku Skyline (40791984045).jpg — https://commons.wikimedia.org/wiki/File:Shinjuku_Skyline_(40791984045).jpg |
 
 ## 사진 출처 (위키미디어 커먼즈)
 
@@ -88,7 +90,8 @@
 
 ## 화면 공통
 
-- 세로 4K 2160×3840, 24fps. 상단 제목·연도 글자 없음. 그림 칸 아래 흰색 한국어 말자막 한 줄, 그 아래 순수 검정 그라데이션.
+- 세로 4K 2160×3840, 24fps. 상단 제목·연도 글자 없음. 그림 칸 아래 흰색 영어 말자막 한 줄, 그 아래 순수 검정 그라데이션.
+- 영어 말자막은 모바일에서 한국어판과 같은 폰트·같은 크기로 한 줄에 들어가도록 **한 줄 12~26자, 최대 28자(공백 포함)**로 끊었다. 줄 끝 마침표·쉼표 없음(숫자 천 단위 쉼표만 허용), 말 호흡 단위로 끊는다.
 - 사진 줄: 화면을 꽉 채우고 움직임 없음. 사진 위에 낙서 없음. 사진은 `사진 1`~`사진 8` 자리에 위키미디어 커먼즈 파일을 넣었고, 자리마다 2~3줄 유지된다. 게티이미지는 쓰지 않는다.
 - 지도 줄: 장면이 시작되면 넓은 세계 지도에서 해당 국가로 당겨 들어가고 국가 표식이 뜬 뒤(약 1.2초), 줄마다 빨간 손글씨 낙서가 왼쪽부터 써지며 그 글씨로 1.4배 확대된다('휙' 소리). 같은 국가가 이어지면 낙서가 위로 쌓이고, 국가가 바뀌면 지도가 옆으로 흘러간다.
 - 지도 위 국가 표식은 국가명 텍스트(USA·GERMANY·JAPAN)로 찍고, 국가 단위가 없으면 가장 가까운 도시(워싱턴·프랑크푸르트·도쿄)로 당겨 들어간다.

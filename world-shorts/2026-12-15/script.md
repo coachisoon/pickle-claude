@@ -1,6 +1,8 @@
-# 미국 정치 쇼츠 1편: 1971년 8월 15일 밤 — 미국이 금을 닫은 날 (닉슨 쇼크)
+# World Shorts 1: The Night of August 15, 1971 — America Shut the Gold Window (Nixon Shock)
 
-> 주제: 브레튼우즈 체제의 금 태환(1온스 35달러)을 닉슨이 1971년 8월 15일 밤 전격 중단하고, 90일 임금·가격 동결과 10% 수입세를 함께 꺼낸 사건. 금고에는 97억 달러어치 금이, 외국 손에는 600억 달러가 있어 여섯 배를 바꿔줄 수 없던 상태였다. 1971년 12월 스미소니언 합의로 금값은 38달러, 엔은 16.9% 절상됐지만 15개월을 못 버티고 1973년 3월 변동환율로 넘어가면서 체제가 끝났다. "그때 그런 일이 있었다" 식의 비시의성 미국 정치·경제사 편.
+> Topic: On the night of August 15, 1971, Nixon suspended Bretton Woods gold convertibility on the spot — one ounce at $35 — and pulled out a 90-day wage and price freeze and a 10% import surcharge in the same move. The vault held $9.7 billion of gold; foreign hands held $60 billion, six times what could ever be redeemed. The Smithsonian Agreement in December 1971 reset gold at $38 and revalued the yen 16.9%, but the system did not last 15 months; floating rates arrived in March 1973 and finished it. An evergreen piece of American political and economic history — not a timely news item.
+
+> Language: **English edition** — the summary and the spoken subtitles (`subtitles.txt`) are English, while the red map scribbles, the Commons photos and the sources are identical to the Korean edition. Subtitles break at **12~26 characters a line, 28 at most including spaces**, so the same font at the same size on a phone screen fits one line exactly as the Korean edition did.
 
 > 규격: 세로 4K(2160×3840), 24fps · 35문장 · 지도 6장면 · 약 70초 · 목소리 없음(줌인 '휙' 소리만)
 
@@ -10,7 +12,7 @@
 
 > 데이터 기준: 2026-12-15 확인 — Federal Reserve History, Office of the Historian(FRUS), IMF, NY Fed, AIER
 
-> 댓글 참전: 미국의 논리(금이 모자랐고 물가·일자리가 급했다)와 상대국의 반발(코널리 "달러는 우리 돈, 문제는 너희 것")을 함께 세우고, 마지막 두 줄이 "닉슨의 선택이었나 vs 어차피 닫힐 문이었나" 질문이다.
+> 댓글 참전: 미국의 논리(금이 모자랐고 물가·일자리가 급했다)와 상대국의 반발(코널리 "달러는 우리 돈, 문제는 너희 것")을 함께 세우고, 마지막 두 줄이 영어판에서 "Did Nixon choose this? / Or was it inevitable?" 질문이다.
 
 ## 화면 구성 요약
 
@@ -34,41 +36,41 @@
 
 | 말자막 | 틀 | 화면 내용 |
 | --- | --- | --- |
-| 1971년 8월 15일 밤 | 사진 | 사진 1 · File:Nixon 30-0316a.jpg — https://commons.wikimedia.org/wiki/File:Nixon_30-0316a.jpg |
-| 미국이 금을 닫았습니다 | 사진 | 사진 1 · File:Nixon 30-0316a.jpg — https://commons.wikimedia.org/wiki/File:Nixon_30-0316a.jpg |
-| 세계가 흔들렸습니다 | 사진 | 사진 1 · File:Nixon 30-0316a.jpg — https://commons.wikimedia.org/wiki/File:Nixon_30-0316a.jpg |
-| 1944년 브레튼우즈에서 | 지도 | USA · 낙서 "BRETTON WOODS _" |
-| 금 1온스에 35달러 | 지도 | USA · 같은 줄 옆 낙서 "GOLD $35 / OZ" |
-| 달러를 금으로 바꿔줬죠 | 지도 | USA · 같은 줄 옆 낙서 "CONVERT ON DEMAND ○" |
-| 전쟁과 복지에 돈을 썼죠 | 사진 | 사진 2 · File:UH-1D helicopters in Vietnam 1966.jpg — https://commons.wikimedia.org/wiki/File:UH-1D_helicopters_in_Vietnam_1966.jpg |
-| 달러가 세계로 퍼졌습니다 | 사진 | 사진 2 · File:UH-1D helicopters in Vietnam 1966.jpg — https://commons.wikimedia.org/wiki/File:UH-1D_helicopters_in_Vietnam_1966.jpg |
-| 프랑스는 금을 달랐죠 | 지도 | FRANCE · 낙서 "GOLD PLEASE" |
-| 달러 대신 금으로요 | 지도 | FRANCE · 같은 줄 옆 낙서 "DE GAULLE 1965 ○" |
-| 달러 신뢰가 흔들렸죠 | 지도 | FRANCE · 같은 줄 옆 낙서 "GOLD RUN _" |
-| 금을 지키거나 | 사진 | 사진 3 · File:400-oz-Gold-Bars-AB-01.jpg — https://commons.wikimedia.org/wiki/File:400-oz-Gold-Bars-AB-01.jpg |
-| 달러를 지켜야 했죠 | 사진 | 사진 3 · File:400-oz-Gold-Bars-AB-01.jpg — https://commons.wikimedia.org/wiki/File:400-oz-Gold-Bars-AB-01.jpg |
-| 금은 97억 달러뿐 | 지도 | USA 새 장면 · 낙서 "US GOLD $9.7B" |
-| 외국이 가진 달러 600억 | 지도 | USA · 같은 줄 옆 낙서 "FOREIGN $60B ○" |
-| 여섯 배를 못 바꿉니다 | 지도 | USA · 같은 줄 옆 낙서 "COVER 16% _" |
-| 사흘 동안 비밀 회의 | 사진 | 사진 4 · File:Richard M. Nixon standing in front of a window inside the Camp David lodge. - NARA - 194468.tif — https://commons.wikimedia.org/wiki/File:Richard_M._Nixon_standing_in_front_of_a_window_inside_the_Camp_David_lodge._-_NARA_-_194468.tif |
-| 보좌관 15명이 모였죠 | 사진 | 사진 4 · File:Richard M. Nixon standing in front of a window inside the Camp David lodge. - NARA - 194468.tif — https://commons.wikimedia.org/wiki/File:Richard_M._Nixon_standing_in_front_of_a_window_inside_the_Camp_David_lodge._-_NARA_-_194468.tif |
-| 금 태환을 먼저 끊습니다 | 지도 | USA 새 장면 · 낙서 "GOLD WINDOW SHUT X" |
-| 이어 90일 가격 동결 | 지도 | USA · 같은 줄 옆 낙서 "90 DAY FREEZE ○" |
-| 10% 수입세까지 | 지도 | USA · 같은 줄 옆 낙서 "10% SURCHARGE _" |
-| 닉슨은 부인했습니다 | 사진 | 사진 5 · File:Richard M. Nixon press conference - NARA - 194712.tif — https://commons.wikimedia.org/wiki/File:Richard_M._Nixon_press_conference_-_NARA_-_194712.tif |
-| 평가절하가 아니라고 | 사진 | 사진 5 · File:Richard M. Nixon press conference - NARA - 194712.tif — https://commons.wikimedia.org/wiki/File:Richard_M._Nixon_press_conference_-_NARA_-_194712.tif |
-| 가격표도 임금도 묶였죠 | 사진 | 사진 5 · File:Richard M. Nixon press conference - NARA - 194712.tif — https://commons.wikimedia.org/wiki/File:Richard_M._Nixon_press_conference_-_NARA_-_194712.tif |
-| 12월 워싱턴에 다시 모였죠 | 지도 | JAPAN · 낙서 "SMITHSONIAN DEC 18 _" |
-| 엔은 16.9% 절상 | 지도 | JAPAN · 같은 줄 옆 낙서 "순위: YEN 16.9*, DM 13.6, FRF 8.6" |
-| 금은 38달러가 됐죠 | 지도 | JAPAN · 같은 줄 옆 낙서 "GOLD $38 ○" |
-| 코널리는 로마에서 말했죠 | 사진 | 사진 6 · File:Portrait of John Connally, Secretary of the Treasury - NARA - 194732.tif — https://commons.wikimedia.org/wiki/File:Portrait_of_John_Connally,_Secretary_of_the_Treasury_-_NARA_-_194732.tif |
-| 달러는 우리 돈이라고 | 사진 | 사진 6 · File:Portrait of John Connally, Secretary of the Treasury - NARA - 194732.tif — https://commons.wikimedia.org/wiki/File:Portrait_of_John_Connally,_Secretary_of_the_Treasury_-_NARA_-_194732.tif |
-| 문제는 너희 것이라고요 | 사진 | 사진 6 · File:Portrait of John Connally, Secretary of the Treasury - NARA - 194732.tif — https://commons.wikimedia.org/wiki/File:Portrait_of_John_Connally,_Secretary_of_the_Treasury_-_NARA_-_194732.tif |
-| 15개월을 못 버텼습니다 | 지도 | USA 새 장면 · 낙서 "GOLD $60 IN 72" |
-| 1973년 다시 42달러 | 지도 | USA · 같은 줄 옆 낙서 "GOLD $42.22 ○" |
-| 그해 3월 변동환율로 | 지도 | USA · 같은 줄 옆 낙서 "BRETTON WOODS OVER _" |
-| 안 닫았으면 달랐을까요 | 사진 | 사진 7 · File:NY stock exchange traders floor LC-U9-10548-6.jpg — https://commons.wikimedia.org/wiki/File:NY_stock_exchange_traders_floor_LC-U9-10548-6.jpg |
-| 어차피 닫힐 문이었을까요 | 사진 | 사진 7 · File:NY stock exchange traders floor LC-U9-10548-6.jpg — https://commons.wikimedia.org/wiki/File:NY_stock_exchange_traders_floor_LC-U9-10548-6.jpg |
+| The night of Aug 15 1971 | 사진 | 사진 1 · File:Nixon 30-0316a.jpg — https://commons.wikimedia.org/wiki/File:Nixon_30-0316a.jpg |
+| US shut its gold window | 사진 | 사진 1 · File:Nixon 30-0316a.jpg — https://commons.wikimedia.org/wiki/File:Nixon_30-0316a.jpg |
+| and the world shook | 사진 | 사진 1 · File:Nixon 30-0316a.jpg — https://commons.wikimedia.org/wiki/File:Nixon_30-0316a.jpg |
+| 1944: Bretton Woods | 지도 | USA · 낙서 "BRETTON WOODS _" |
+| gold cost $35 an ounce | 지도 | USA · 같은 줄 옆 낙서 "GOLD $35 / OZ" |
+| any dollar paid in gold | 지도 | USA · 같은 줄 옆 낙서 "CONVERT ON DEMAND ○" |
+| War and welfare spending | 사진 | 사진 2 · File:UH-1D helicopters in Vietnam 1966.jpg — https://commons.wikimedia.org/wiki/File:UH-1D_helicopters_in_Vietnam_1966.jpg |
+| dollars flooded the world | 사진 | 사진 2 · File:UH-1D helicopters in Vietnam 1966.jpg — https://commons.wikimedia.org/wiki/File:UH-1D_helicopters_in_Vietnam_1966.jpg |
+| France demanded gold | 지도 | FRANCE · 낙서 "GOLD PLEASE" |
+| gold instead of dollars | 지도 | FRANCE · 같은 줄 옆 낙서 "DE GAULLE 1965 ○" |
+| Dollar trust cracked | 지도 | FRANCE · 같은 줄 옆 낙서 "GOLD RUN _" |
+| Keep the gold | 사진 | 사진 3 · File:400-oz-Gold-Bars-AB-01.jpg — https://commons.wikimedia.org/wiki/File:400-oz-Gold-Bars-AB-01.jpg |
+| or keep the dollar | 사진 | 사진 3 · File:400-oz-Gold-Bars-AB-01.jpg — https://commons.wikimedia.org/wiki/File:400-oz-Gold-Bars-AB-01.jpg |
+| America held only $9.7B | 지도 | USA 새 장면 · 낙서 "US GOLD $9.7B" |
+| foreign holders had $60B | 지도 | USA · 같은 줄 옆 낙서 "FOREIGN $60B ○" |
+| six times what it held | 지도 | USA · 같은 줄 옆 낙서 "COVER 16% _" |
+| Three days of secret talks | 사진 | 사진 4 · File:Richard M. Nixon standing in front of a window inside the Camp David lodge. - NARA - 194468.tif — https://commons.wikimedia.org/wiki/File:Richard_M._Nixon_standing_in_front_of_a_window_inside_the_Camp_David_lodge._-_NARA_-_194468.tif |
+| fifteen aides in one room | 사진 | 사진 4 · File:Richard M. Nixon standing in front of a window inside the Camp David lodge. - NARA - 194468.tif — https://commons.wikimedia.org/wiki/File:Richard_M._Nixon_standing_in_front_of_a_window_inside_the_Camp_David_lodge._-_NARA_-_194468.tif |
+| Shut the gold window first | 지도 | USA 새 장면 · 낙서 "GOLD WINDOW SHUT X" |
+| then freeze prices 90 days | 지도 | USA · 같은 줄 옆 낙서 "90 DAY FREEZE ○" |
+| plus a 10% import tax | 지도 | USA · 같은 줄 옆 낙서 "10% SURCHARGE _" |
+| Nixon flatly denied it | 사진 | 사진 5 · File:Richard M. Nixon press conference - NARA - 194712.tif — https://commons.wikimedia.org/wiki/File:Richard_M._Nixon_press_conference_-_NARA_-_194712.tif |
+| not a devaluation | 사진 | 사진 5 · File:Richard M. Nixon press conference - NARA - 194712.tif — https://commons.wikimedia.org/wiki/File:Richard_M._Nixon_press_conference_-_NARA_-_194712.tif |
+| he froze wages and prices | 사진 | 사진 5 · File:Richard M. Nixon press conference - NARA - 194712.tif — https://commons.wikimedia.org/wiki/File:Richard_M._Nixon_press_conference_-_NARA_-_194712.tif |
+| December in Washington | 지도 | JAPAN · 낙서 "SMITHSONIAN DEC 18 _" |
+| the yen revalued 16.9% | 지도 | JAPAN · 같은 줄 옆 낙서 "순위: YEN 16.9*, DM 13.6, FRF 8.6" |
+| gold reset to $38 | 지도 | JAPAN · 같은 줄 옆 낙서 "GOLD $38 ○" |
+| Connally said it in Rome | 사진 | 사진 6 · File:Portrait of John Connally, Secretary of the Treasury - NARA - 194732.tif — https://commons.wikimedia.org/wiki/File:Portrait_of_John_Connally,_Secretary_of_the_Treasury_-_NARA_-_194732.tif |
+| the dollar is our money | 사진 | 사진 6 · File:Portrait of John Connally, Secretary of the Treasury - NARA - 194732.tif — https://commons.wikimedia.org/wiki/File:Portrait_of_John_Connally,_Secretary_of_the_Treasury_-_NARA_-_194732.tif |
+| the problem is yours | 사진 | 사진 6 · File:Portrait of John Connally, Secretary of the Treasury - NARA - 194732.tif — https://commons.wikimedia.org/wiki/File:Portrait_of_John_Connally,_Secretary_of_the_Treasury_-_NARA_-_194732.tif |
+| It lasted just 15 months | 지도 | USA 새 장면 · 낙서 "GOLD $60 IN 72" |
+| gold at $42.22 | 지도 | USA · 같은 줄 옆 낙서 "GOLD $42.22 ○" |
+| March 1973: free float | 지도 | USA · 같은 줄 옆 낙서 "BRETTON WOODS OVER _" |
+| Did Nixon choose this? | 사진 | 사진 7 · File:NY stock exchange traders floor LC-U9-10548-6.jpg — https://commons.wikimedia.org/wiki/File:NY_stock_exchange_traders_floor_LC-U9-10548-6.jpg |
+| Or was it inevitable? | 사진 | 사진 7 · File:NY stock exchange traders floor LC-U9-10548-6.jpg — https://commons.wikimedia.org/wiki/File:NY_stock_exchange_traders_floor_LC-U9-10548-6.jpg |
 
 ## 사진 출처 (위키미디어 커먼즈)
 
@@ -86,7 +88,8 @@
 
 ## 화면 공통
 
-- 세로 4K 2160×3840, 24fps. 상단 제목·연도 글자 없음. 그림 칸 아래 흰색 한국어 말자막 한 줄, 그 아래 순수 검정 그라데이션.
+- 세로 4K 2160×3840, 24fps. 상단 제목·연도 글자 없음. 그림 칸 아래 흰색 영어 말자막 한 줄, 그 아래 순수 검정 그라데이션.
+- 영어 말자막은 모바일에서 한국어판과 같은 폰트·같은 크기로 한 줄에 들어가도록 **한 줄 12~26자, 최대 28자(공백 포함)**로 끊었다. 줄 끝 마침표·쉼표 없음(숫자 천 단위 쉼표만 허용), 말 호흡 단위로 끊는다.
 - 사진 줄: 화면을 꽉 채우고 움직임 없음. 사진 위에 낙서 없음. 사진은 `사진 1`~`사진 7` 자리에 위키미디어 커먼즈 파일을 넣었고, 자리마다 2~3줄 유지된다. 게티이미지는 쓰지 않는다.
 - 지도 줄: 장면이 시작되면 넓은 세계 지도에서 해당 국가로 당겨 들어가고 국가 표식이 뜬 뒤(약 1.2초), 줄마다 빨간 손글씨 낙서가 왼쪽부터 써지며 그 글씨로 1.4배 확대된다('휙' 소리). 같은 국가가 이어지면 낙서가 위로 쌓이고, USA→FRANCE→USA→JAPAN처럼 국가가 바뀌면 지도가 옆으로 흘러간다.
 - 지도 위 국가 표식은 국가명 텍스트(USA·FRANCE·JAPAN)로 찍고, 지도에 국가 단위가 없으면 가장 가까운 수도(워싱턴·파리·도쿄)로 당겨 들어간다.
