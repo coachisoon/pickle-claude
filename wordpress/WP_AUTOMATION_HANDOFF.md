@@ -1,46 +1,50 @@
-# 영문 워드프레스 10개 사이트 일일 자동발행 이관 가이드 (워드프레스 전용 세션용)
+# 영문 워드프레스 15개 사이트 일일 자동발행 이관 가이드 (워드프레스 전용 세션용)
 
-대표님(치순님) 지시로 영문 워드프레스 10개 사이트 일일 자동발행(16:00 · 21:00 · 02:00, 하루 총 30편)을 피클에서 클로드 코드 **워드프레스 전용 세션**으로 이관합니다.
+대표님(치순님) 지시로 영문 워드프레스 **15개 사이트(기존 10개 + 신규 5개)** 일일 자동발행(16:00 · 21:00 · 02:00, 사이트당 하루 3편 = 총 45편)을 피클에서 클로드 코드 **워드프레스 전용 세션**으로 이관합니다.
 
 ---
 
-## 1. 10개 사이트 목록 & REST API 엔드포인트
-모든 사이트는 서브도메인으로 전환되었으며, 옛 경로(`cueration.com/<slug>/...`)는 301 리다이렉트되므로 **반드시 서브도메인 엔드포인트**만 사용합니다.
+## 1. 전체 15개 사이트 목록 & REST API 엔드포인트
+모든 사이트는 서브도메인으로 전환되었으며, **반드시 서브도메인 엔드포인트**만 사용합니다. (11~15번은 현재 가비아 서버 설치 진행 중, 완료 즉시 최종 확인 공지 예정)
 
-| # | slug | 도메인 | 주제 | DB prefix | REST API 엔드포인트 |
-| --- | --- | --- | --- | --- | --- |
-| 1 | `aitools` | https://aitools.cueration.com | AI Tools by Profession | `wp01_` | `https://aitools.cueration.com/wp-json/wp/v2/posts` |
-| 2 | `saas` | https://saas.cueration.com | Small Business SaaS Guide | `wp02_` | `https://saas.cueration.com/wp-json/wp/v2/posts` |
-| 3 | `wealth` | https://wealth.cueration.com | Life-Stage Finance | `wp03_` | `https://wealth.cueration.com/wp-json/wp/v2/posts` |
-| 4 | `ev` | https://ev.cueration.com | EV Ownership Costs | `wp04_` | `https://ev.cueration.com/wp-json/wp/v2/posts` |
-| 5 | `well` | https://well.cueration.com | Ergonomics, Sleep & Home Wellness | `wp05_` | `https://well.cueration.com/wp-json/wp/v2/posts` |
-| 6 | `tax` | https://tax.cueration.com | Freelancer Tax Deductions | `wp06_` | `https://tax.cueration.com/wp-json/wp/v2/posts` |
-| 7 | `senior` | https://senior.cueration.com | Retirement & Senior Care | `wp07_` | `https://senior.cueration.com/wp-json/wp/v2/posts` |
-| 8 | `pet` | https://pet.cueration.com | Pet Insurance & Vet Costs | `wp08_` | `https://pet.cueration.com/wp-json/wp/v2/posts` |
-| 9 | `homelab` | https://homelab.cueration.com | HomeLab Guides | `wp09_` | `https://homelab.cueration.com/wp-json/wp/v2/posts` |
-| 10 | `learn` | https://learn.cueration.com | Career-Switch Courses | `wp10_` | `https://learn.cueration.com/wp-json/wp/v2/posts` |
+| # | slug | 도메인 | 주제 | DB prefix | REST API 엔드포인트 | 상태 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | `aitools` | https://aitools.cueration.com | AI Tools by Profession | `wp01_` | `https://aitools.cueration.com/wp-json/wp/v2/posts` | 운영중 |
+| 2 | `saas` | https://saas.cueration.com | Small Business SaaS Guide | `wp02_` | `https://saas.cueration.com/wp-json/wp/v2/posts` | 운영중 |
+| 3 | `wealth` | https://wealth.cueration.com | Life-Stage Finance | `wp03_` | `https://wealth.cueration.com/wp-json/wp/v2/posts` | 운영중 |
+| 4 | `ev` | https://ev.cueration.com | EV Ownership Costs | `wp04_` | `https://ev.cueration.com/wp-json/wp/v2/posts` | 운영중 |
+| 5 | `well` | https://well.cueration.com | Ergonomics, Sleep & Home Wellness | `wp05_` | `https://well.cueration.com/wp-json/wp/v2/posts` | 운영중 |
+| 6 | `tax` | https://tax.cueration.com | Freelancer Tax Deductions | `wp06_` | `https://tax.cueration.com/wp-json/wp/v2/posts` | 운영중 |
+| 7 | `senior` | https://senior.cueration.com | Retirement & Senior Care | `wp07_` | `https://senior.cueration.com/wp-json/wp/v2/posts` | 운영중 |
+| 8 | `pet` | https://pet.cueration.com | Pet Insurance & Vet Costs | `wp08_` | `https://pet.cueration.com/wp-json/wp/v2/posts` | 운영중 |
+| 9 | `homelab` | https://homelab.cueration.com | HomeLab Guides | `wp09_` | `https://homelab.cueration.com/wp-json/wp/v2/posts` | 운영중 |
+| 10 | `learn` | https://learn.cueration.com | Career-Switch Courses | `wp10_` | `https://learn.cueration.com/wp-json/wp/v2/posts` | 운영중 |
+| 11 | `insurance` | https://insurance.cueration.com | Insurance & Health Plans | `wp11_` | `https://insurance.cueration.com/wp-json/wp/v2/posts` | 설치중 |
+| 12 | `credit` | https://credit.cueration.com | Credit & Business Loans | `wp12_` | `https://credit.cueration.com/wp-json/wp/v2/posts` | 설치중 |
+| 13 | `legal` | https://legal.cueration.com | Everyday Legal & Business Formation | `wp13_` | `https://legal.cueration.com/wp-json/wp/v2/posts` | 설치중 |
+| 14 | `home` | https://home.cueration.com | Home Repair & Remodeling Costs | `wp14_` | `https://home.cueration.com/wp-json/wp/v2/posts` | 설치중 |
+| 15 | `cyber` | https://cyber.cueration.com | Cybersecurity & Business IT | `wp15_` | `https://cyber.cueration.com/wp-json/wp/v2/posts` | 설치중 |
 
-- 로그인 사용자: `editor` (Basic Auth, WP Application Password 사용 — 보안상 이 문서에 비밀번호를 적지 않습니다. 로컬에 없으면 `@코코` 또는 대표님께 요청)
-- Cloudflare Zone ID: `57d1ce4489df86049488b129d76f4ca0` (Worker 프록시 구조상 캐시 퍼지는 URL 단위가 아닌 `purge_everything` 사용)
+- 로그인 사용자: `editor` (Basic Auth, WP Application Password 사용)
+- Cloudflare Zone ID: `57d1ce4489df86049488b129d76f4ca0` (Worker 프록시 구조상 캐시 퍼지는 `purge_everything` 사용)
 
 ---
 
 ## 2. 원고 · 차트 이미지 · 모바일 표 · SEO 규격 (필수)
 
 1. **키워드 & 팩트**:
-   - 아래 3. 기발행 30편과 겹치지 않는 미국 고단가 실무형 롱테일 키워드 1개/사이트 선정.
+   - 기발행 이력과 겹치지 않는 미국 고단가 실무형 롱테일 키워드 1개/사이트 선정.
    - 반드시 웹 검색으로 **2026년 공식 수치(가격·요율·세법·제원·공식 출처)**만 검증해 사용. 추측/지어내기 금지.
 2. **영문 본문**:
    - **1,200~1,800단어 이상** 영문 실무형 기사 (비교표·체크리스트·FAQ 포함, AI 상투어 배제).
 3. **비교표 모바일 규칙** (모바일 390×844 깨짐 방지):
-   - 비교표는 **3~4열 이내**로 구성하고 반드시 `<figure class="wp-block-table"><table>...</table></figure>`로 감싼다. (10개 사이트 Custom CSS에 이미 반응형 가로 스크롤 적용 완료)
+   - 비교표는 **3~4열 이내**로 구성하고 반드시 `<figure class="wp-block-table"><table>...</table></figure>`로 감싼다.
 4. **비교 차트 PNG 이미지 생성 규칙**:
-   - Python(`matplotlib` + `Pillow`)으로 `#1F3C88`(큐레이션 메인 네이비) 계열의 깔끔한 영문 비교 차트/인포그래픽 PNG 생성.
-   - 해상도: 가로 1200px 권장, **파일 크기 80KB 이하** (색상 수 축소/PNG 최적화), WP Media API(`/wp-json/wp/v2/media`) 업로드 후 본문 상단~중단 삽입.
+   - Python(`matplotlib` + `Pillow`)으로 `#1F3C88` 계열의 영문 비교 차트/인포그래픽 PNG 생성.
+   - 해상도: 가로 1200px 권장, **파일 크기 80KB 이하**, WP Media API 업로드 후 본문 삽입.
 5. **SEO & 발행 & 캐시**:
-   - REST `meta` 필드의 `_genesis_title`/`_genesis_description`은 The SEO Framework가 REST에 등록하지 않아 무시됨 → `excerpt`로 메타 설명 대체 출력 또는 필요시 SSH+MySQL로 `wpXX_postmeta` 직접 반영.
-   - `status: "publish"`로 발행 후 Cloudflare `purge_everything`, 라이브 URL HTTP 200 확인.
-   - 가비아 웹 호스팅 디스크 여유 용량(현재 약 0.8GB / 5GB) 주기적 체크.
+   - `excerpt`로 메타 설명 대체 출력 또는 SSH+MySQL `wpXX_postmeta` 직접 반영.
+   - `status: "publish"` 후 Cloudflare `purge_everything`, 라이브 URL HTTP 200 확인.
 
 ---
 
